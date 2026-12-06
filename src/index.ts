@@ -34,7 +34,7 @@ const allowedOrigins = Array.from(
       .split(',')
       .map((origin) => origin.trim())
       .filter(Boolean),
-    'https://vendora-server-production-530d2302.up.railway.app',
+    'https://vendora-web-lilac.vercel.app'
   ]),
 );
 app.use(cors({ origin: allowedOrigins, credentials: true }));
